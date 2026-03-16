@@ -1,0 +1,14 @@
+{
+  "name": "ghost-shipkit",
+  "version": "1.0.0",
+  "description": "Ghost CMS deployment wrapper for ShipKit",
+  "scripts": {
+    "start": "node node_modules/ghost/core/index.js"
+  },
+  "dependencies": {
+    "ghost": "^5.82.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <22.0.0"
+  }
+}
